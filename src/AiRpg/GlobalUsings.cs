@@ -1,0 +1,10 @@
+global using System.ComponentModel;
+global using System.Reflection;
+global using System.Text;
+global using System.Text.RegularExpressions;
+global using Microsoft.SemanticKernel;
+global using Microsoft.SemanticKernel.Agents;
+global using Microsoft.SemanticKernel.ChatCompletion;
+global using Microsoft.SemanticKernel.Connectors.OpenAI;
+global using Spectre.Console;
+global using Spectre.Console.Cli;

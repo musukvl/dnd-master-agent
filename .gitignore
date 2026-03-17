@@ -1,0 +1,49 @@
+# Build results
+**/bin/
+**/obj/
+
+# Visual Studio / VS for Mac
+.vs/
+**/*.user
+**/*.suo
+**/*.userosscache
+**/*.sln.docstates
+
+# MonoDevelop / Xamarin Studio
+*.userprefs
+
+# Rider / JetBrains
+.idea/
+
+# .NET tooling
+.dotnet/
+.packages/
+packages/
+**/artifacts/
+
+# NuGet
+*.nupkg
+*.snupkg
+**/project.assets.json
+**/project.packagespec.json
+**/*.nuget.dgspec.json
+**/*.nuget.g.props
+**/*.nuget.g.targets
+
+# Test results
+TestResults/
+**/*.trx
+**/*.coverage
+**/*.coveragexml
+
+# Logs / diagnostics
+*.log
+
+# OS / misc
+.DS_Store
+Thumbs.db
+
+# Optional local env files
+.env
+.env.*
+.idea/

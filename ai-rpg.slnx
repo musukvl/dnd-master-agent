@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AiRpg/AiRpg.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/AiRpg.Tests/AiRpg.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,32 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+max_line_length = off
+
+# Default: C# / .NET style
+[*.{cs,csx}]
+indent_style = space
+indent_size = 4
+
+# XML-based project/config files (commonly 2 spaces)
+[*.{csproj,props,targets,xml,config}]
+indent_style = space
+indent_size = 2
+
+# JSON/TOML/YAML (commonly 2 spaces)
+[*.{json,jsonc,toml,yml,yaml}]
+indent_style = space
+indent_size = 2
+
+# Markdown: allow intentional trailing whitespace for hard line breaks
+[*.md]
+trim_trailing_whitespace = false
+
+# Shell scripts
+[*.sh]
+indent_style = space
+indent_size = 2
